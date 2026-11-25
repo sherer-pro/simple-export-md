@@ -48,9 +48,9 @@ simple-export-md/
     simple-export-md-{locale}.po
     simple-export-md-{locale}.mo
     simple-export-md-{locale}-simple-export-md.json
-  THIRD-PARTY-NOTICES.md
   docs/
     extensions.md
+    THIRD-PARTY-NOTICES.md
 ```
 
 ## Build And Checks
@@ -142,7 +142,7 @@ The block editor assets are enqueued only in admin editor context and only for u
 
 ## Third-Party Code
 
-Turndown is vendored in `assets/turndown.js` and `assets/turndown.min.js`. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Turndown is vendored in `assets/turndown.js` and `assets/turndown.min.js`. See [THIRD-PARTY-NOTICES.md](docs/THIRD-PARTY-NOTICES.md).
 
 ## License
 

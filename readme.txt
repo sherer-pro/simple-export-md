@@ -2,9 +2,9 @@
 Contributors: skreep
 Tags: markdown, export, clipboard, content, editor
 Requires at least: 6.0
-Tested up to: 7.1.4
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,11 @@ Run `npm ci`, `npm run build`, `npm test`, `npm audit --audit-level=low`, and `p
 
 == Changelog ==
 
+= 0.2.1 =
+* Register bundled translations on init, including for manual ZIP installations.
+* Preserve the bundled Turndown license notice in the documentation directory.
+* Verify block editor compatibility with WordPress 7.2 RC3.
+
 = 0.2.0 =
 * Add an independent JavaScript extension API for custom Gutenberg blocks and HTML, with opt-in format controls.
 * Support asynchronous adapters returning HTML, static inline SVG or image URLs, with deadlines and clear error handling.
@@ -112,6 +117,9 @@ Run `npm ci`, `npm run build`, `npm test`, `npm audit --audit-level=low`, and `p
 This plugin is open-source software licensed under the GPLv2 or later.
 
 == Upgrade Notice ==
+
+= 0.2.1 =
+Improves translation loading for manual installations and includes WordPress 7.2 compatibility testing.
 
 = 0.2.0 =
 Adds optional third-party export adapters and fixes WordPress 7.1 page/block compatibility. Standard export remains the default. SVG support uses a restricted static profile; compatible adapters are supplied separately by themes or plugins.

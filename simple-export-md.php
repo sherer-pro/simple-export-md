@@ -3,7 +3,7 @@
  * Plugin Name: Simple Export to Markdown
  * Plugin URI: https://github.com/sherer-pro/simple-export-md
  * Description: Adds a Gutenberg panel “Export to Markdown” with buttons to download .md or copy Markdown to clipboard.
- * Version:     0.2.0
+ * Version:     0.2.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author:      Pavel Sherer
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'SHERER_EXPORT_MD_VERSION', '0.2.0' );
+define( 'SHERER_EXPORT_MD_VERSION', '0.2.1' );
 define( 'SHERER_EXPORT_MD_MIN_PHP', '7.4' );
 define( 'SHERER_EXPORT_MD_MIN_WP', '6.0' );
 define( 'SHERER_EXPORT_MD_TEXT_DOMAIN', 'simple-export-md' );
@@ -36,7 +36,7 @@ function sherer_export_md_load_textdomain() {
         dirname( plugin_basename( __FILE__ ) ) . '/languages'
     );
 }
-add_action( 'plugins_loaded', 'sherer_export_md_load_textdomain' );
+add_action( 'init', 'sherer_export_md_load_textdomain', 0 );
 
 /**
  * Requirements check: PHP >= 7.4, WordPress >= 6.0.
